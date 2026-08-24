@@ -1,0 +1,25 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "/Users/mechols/.local/bin/uv",
+      "runtimeArgs": ["run", "python", "main.py"],
+      "port": 8001,
+      "cwd": "server",
+      "env": {
+        "UV_CACHE_DIR": "/tmp/uv-cache"
+      }
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "/opt/homebrew/bin/npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "cwd": "client",
+      "env": {
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  ]
+}
